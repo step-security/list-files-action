@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "mirko-felice/list-files-action",
+    "synced_tag": "v3.0.5",
+    "synced_commit": "790c9737b7acae4a47b6afc896fc603780f16b5d",
+    "archived": false
+  }
+}
